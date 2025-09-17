@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Reserva de Espacios</title>
+</head>
+<body>
+<h2>Formulario de Reserva</h2>
+
+
+<form action="ReservaServlet" method="post">
+    Nombre de usuario: <input type="text" name="nombre"><br><br>
+    Fecha de reserva: <input type="date" name="fecha"><br><br>
+    Espacio de trabajo:
+    <select name="espacio">
+        <option value="">Seleccione...</option>
+        <option value="Escritorio">Escritorio</option>
+        <option value="Sala de reuniones">Sala de reuniones</option>
+        <option value="Oficina privada">Oficina privada</option>
+    </select><br><br>
+    Duración (horas): <input type="number" name="duracion" min="1"><br><br>
+    <input type="submit" value="Reservar">
+</form>
+
+
+<p><a href="ListaReservasServlet">Ver lista de reservas</a></p>
+</body>
+</html>
